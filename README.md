@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" alt="Muhammad Umair Azeem, Data Science and Machine Learning" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./dark-v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light-v2.svg">
+  <img src="./dark-v2.svg" alt="Muhammad Umair Azeem, Data Science and Machine Learning" width="100%">
 </picture>
 
 ## About me
@@ -33,6 +33,6 @@ I’m a BS Computer Science student (6th semester) at Virtual University of Paki
 - HCIA-AI and HCIA-Cloud Computing, Huawei (2022)
 
 ## Connect
-Open to Data Science and Machine Learning internships.
+Open to opportunities in Data Science and Machine Learning.
 
 [Email](mailto:umair4361227@gmail.com) · [LinkedIn](https://www.linkedin.com/in/m-umair-azeem-458a7723a/) · [GitHub](https://github.com/umair-fullstack)
