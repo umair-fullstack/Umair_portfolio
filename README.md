@@ -35,4 +35,4 @@ I’m a BS Computer Science student (6th semester) at Virtual University of Paki
 ## Connect
 Open to Data Science and Machine Learning internships.
 
-[Email](mailto:umair4361227@gmail.com) · [LinkedIn](https://www.linkedin.com/in/m-umair-azeem-458a7723a/) · [GitHub](https://github.com/UmAir227)
+[Email](mailto:umair4361227@gmail.com) · [LinkedIn](https://www.linkedin.com/in/m-umair-azeem-458a7723a/) · [GitHub](https://github.com/umair-fullstack)
